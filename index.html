@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>portfolio website</title>
+    <link
+      <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Birthstone&display=swap" rel="stylesheet">
+    />
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0px;
+        min-width: 100vh;
+        background: url(image\ 5.jpg);
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+        
+        
+      }
+
+      .header {
+        display: flex;
+        justify-content: space-between;
+        
+      }
+
+      .left {
+      display: flex;
+      align-items: center;
+      padding: 10px 20px;
+        
+      }
+
+      .left img {
+padding: 6px;
+background-color: transparent;
+width: 42px;
+height: 42px;
+border-radius: 50%;
+}
+.left img:hover{
+
+border: 2px solid blueviolet;
+cursor: pointer;
+
+
+}
+      
+      .Mid {
+  
+  width: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.navbar {
+  display: flex;
+  gap: 53px;
+}
+
+      .navbar li a {
+        color:wheat;
+        text-decoration: none;
+        font-size: 23px;
+        font-family: "Birthstone", cursive;
+      }
+      .navbar .active , .navbar li a:hover{
+
+        color: cyan;
+        border-bottom: 2px solid goldenrod;
+  }
+  .right{
+        display: flex;
+    width: 102px;
+    height: 29px;
+    margin: 11px 20px;
+    gap: 10px;
+  }
+
+.btn{
+  background-color:black;
+  color: whitesmoke;
+  font-size: 18px;
+  font-family: "Birthstone", cursive;
+  box-shadow:0px 4px 10px rgba(0, 0, 0, 0.3);
+}
+.right .btn:hover{
+
+  background-color:darkturquoise;
+  color: black;
+  cursor: pointer;
+  }
+  
+  .container {
+  position: relative;      /* child absolute ko control kare */
+  width: 100%;
+  height: calc(100vh - 80px);
+  color: burlywood;
+  font-family: "Birthstone", cursive;
+  padding: 0 80px;
+  
+}
+.intro {
+  position: absolute;
+  right: 180px;
+  top: 45%;
+  transform: translateY(-50%);
+  text-align: left;
+  
+}
+.intro h1 {
+  font-size: 46px;
+  color:#ffd86b;
+  margin-bottom: 10px;
+  font-size: 56px;
+}
+
+.intro h2 {
+  font-size: 30px;
+  color:goldenrod;
+  margin-bottom: 12px;
+  font-weight: 500;
+  font-size: 30px;
+}
+
+.intro p {
+  font-size: 17px;
+  color: plum;
+  max-width: 320px;
+  line-height: 1.6;
+  font-size: 17px;
+}
+.intro h2 span {
+color:goldenrod;
+}
+
+
+
+
+
+
+
+
+</style>
+  </head>
+  <body>
+    <div class="header">
+      <div class="left">
+        <img src="logo2.png" alt="error in loading image">
+      </div>
+
+      <div class="Mid">
+        <ul class="navbar">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">Help</a></li>
+        </ul>
+      </div>
+
+      <div class="right">
+        <button class="btn">Contact</button>
+        <button class="btn">Email</button>
+</div>
+</header> 
+</div>
+
+<div class="container">
+    <div class="intro">
+  <h1>Hi, I'm Rishabh</h1>
+  <h2>Frontend Developer</h2>
+  <p>I build clean & interactive websites......</p>
+</div>
+
+    
+
+
+</div>
+
+  
+
+
+
+
+      
+    </div>
+  </body>
+</html>
